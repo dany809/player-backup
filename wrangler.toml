@@ -1,0 +1,16 @@
+name = "player-backup"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+[[durable_objects.bindings]]
+name = "BACKUPS"
+class_name = "Backup"
+
+[[durable_objects.bindings]]
+name = "GUARDS"
+class_name = "Guard"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Backup", "Guard"]

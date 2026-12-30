@@ -1,0 +1,15 @@
+{
+  "name": "player-backup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keeps locked backups for the Player app",
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node test/ask.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
